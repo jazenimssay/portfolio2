@@ -5222,7 +5222,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!portfolio) return;
 
     /* Let the first paint finish before the window animates in. */
-    setTimeout(() => openWindow(portfolio), 260);
+    //setTimeout(() => openWindow(portfolio), 260);
 
   })();
 
